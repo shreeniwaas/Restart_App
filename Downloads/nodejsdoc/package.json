@@ -1,0 +1,14 @@
+{
+  "name": "nodejs-express-production-masterclass",
+  "version": "1.0.0",
+  "description": "Node.js & Express.js Zero to Advanced Production Masterclass Curriculum",
+  "main": "index.js",
+  "scripts": {
+    "dashboard": "cmd /c npm --prefix dashboard run dev",
+    "api": "cmd /c npm --prefix projects/production-express-api run dev",
+    "test:api": "cmd /c npm --prefix projects/production-express-api test"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
